@@ -1,4 +1,4 @@
-# Quantum software engineer building fault-tolerant algorithms & scientific tools
+# Senior quantum application architect building fault-tolerant algorithms & scientific tools
 
 ![Python](https://img.shields.io/badge/-Python-black?logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/-C%2B%2B-black?logo=cplusplus&logoColor=white)
