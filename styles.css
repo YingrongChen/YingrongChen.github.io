@@ -1677,3 +1677,61 @@ html {
         transition: none;
     }
 }
+/* Microsoft roles grouped under one employer */
+.role-progression {
+    margin: 4px 0 0;
+    padding: 0 0 0 14px;
+    list-style: none;
+    border-left: 2px solid rgba(54, 85, 143, 0.3);
+}
+
+.role-progression li {
+    position: relative;
+}
+
+.role-progression li + li {
+    margin-top: 14px;
+}
+
+.role-progression li::before {
+    position: absolute;
+    top: 5px;
+    left: -20px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #36558f;
+    content: "";
+}
+
+.role-progression li:not(:first-child)::before {
+    background: var(--poster-blue-soft);
+    border: 2px solid #36558f;
+}
+
+.experience-card .role-date {
+    margin-bottom: 2px;
+    color: #4f5867;
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.experience-card .role-progression .role {
+    margin-bottom: 2px;
+    font-weight: 600;
+}
+
+.experience-card .role-area {
+    margin-bottom: 0;
+    color: #4f5867;
+    font-size: 0.82rem;
+    line-height: 1.55;
+}
+
+.code-date {
+    margin-top: 2px;
+    display: block;
+    color: #8c3217;
+    font-size: 0.66rem;
+    font-weight: 700;
+}

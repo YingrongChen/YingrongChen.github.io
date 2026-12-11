@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=20261015-3" />
+  <link rel="stylesheet" href="/styles.css?v=20261211-1" />
 </head>
 
 <body class="profile-poster-page">
@@ -22,8 +22,8 @@
         <a href="#education">Education</a>
         <a href="#experience">Experience</a>
         <a href="#code">Projects</a>
-        <a href="#research">Research</a>
-        <a href="#footprint">Posts</a>
+        <a href="#research">Publications</a>
+        <a href="#footprint">Press</a>
         <a href="#constellation">Interests</a>
         <a href="#contact">Contact</a>
       </div>
@@ -43,7 +43,7 @@
         <p class="hello">Hello, my name is</p>
         <h1 itemprop="name">Yingrong <span>Chen</span></h1>
         <p class="intro-copy">
-          I work on fault-tolerant quantum algorithms, resource estimation, and quantum chemistry software.
+          I build quantum and scientific software: fault-tolerant quantum algorithms, resource estimation, and GPU-accelerated computational chemistry.
         </p>
       </div>
     </header>
@@ -52,45 +52,49 @@
       <section class="poster-card education-card" id="education">
         <h2>Education</h2>
         <div class="education-row">
-          <p>2025 – Now</p>
-          <div><h3>University of Washington</h3><span>Physics</span></div>
+          <p>Sep 2025 – Now</p>
+          <div><h3>University of Washington</h3><span>M.S. in Physics (part-time)</span></div>
         </div>
         <div class="education-row">
-          <p>2020 – 2023</p>
-          <div><h3>Emory University</h3><span>Chemistry + Computer Science</span></div>
+          <p>Aug 2020 – Dec 2023</p>
+          <div><h3>Emory University</h3><span>B.S. in Chemistry (High Honors), double major in Computer Science</span></div>
         </div>
       </section>
 
       <section class="poster-card experience-card" id="experience">
         <h2>Experience</h2>
-        <article>
-          <p class="date">2026 – Now</p>
+        <article class="employer-group">
+          <p class="date">2024 – Now</p>
           <h3><a class="experience-link" href="https://quantum.microsoft.com/en-us/vision/quantum-for-chemistry" target="_blank" rel="noreferrer">Microsoft</a></h3>
-          <p class="role">Senior Quantum Application Architect</p>
-          <p>Building quantum software and scientific applications of quantum computing.</p>
+          <ol class="role-progression">
+            <li>
+              <p class="role-date">Dec 2026 – Now</p>
+              <p class="role">Senior Quantum Application Architect</p>
+              <p class="role-area">Quantum software and scientific applications of quantum computing.</p>
+            </li>
+            <li>
+              <p class="role-date">Jul 2025 – Nov 2026</p>
+              <p class="role">Quantum Software Engineer 2</p>
+              <p class="role-area">Quantum algorithms and resource estimation.</p>
+            </li>
+            <li>
+              <p class="role-date">Jan 2024 – Jun 2025</p>
+              <p class="role">Software Engineer</p>
+              <p class="role-area">Quantum chemistry and computational drug discovery software.</p>
+            </li>
+          </ol>
         </article>
         <article>
-          <p class="date">2025 – 2026</p>
-          <h3><a class="experience-link" href="https://github.com/microsoft/qdk-chemistry" target="_blank" rel="noreferrer">Microsoft</a></h3>
-          <p class="role">Quantum Software Engineer 2</p>
-        </article>
-        <article>
-          <p class="date">2024 – 2025</p>
-          <h3><a class="experience-link" href="https://azure.microsoft.com/en-us/blog/quantum/2024/06/18/introducing-two-powerful-new-capabilities-in-azure-quantum-elements-generative-chemistry-and-accelerated-dft/" target="_blank" rel="noreferrer">Microsoft</a></h3>
-          <p class="role">Software Engineer</p>
-          <p>GPU-accelerated quantum mechanics calculations and Azure-powered computational drug design.</p>
-        </article>
-        <article>
-          <p class="date">2022 – 2023</p>
+          <p class="date">May 2022 – Aug 2023</p>
           <h3><a class="experience-link" href="https://meilerlab.org/" target="_blank" rel="noreferrer">Meiler Lab</a></h3>
           <p class="role">Research Student</p>
-          <p>Protein modeling, molecular dynamics, and C++ contributions to Rosetta.</p>
+          <p>Integrated the BioChemical Library into Rosetta in C++, adding protein–ligand scoring and conformer generation. Modeled how phosphorylation changes α-synuclein's interactions with immune proteins in Parkinson's disease, using AlphaFold2, Rosetta, and Amber.</p>
         </article>
         <article>
-          <p class="date">2022 – 2023</p>
+          <p class="date">Jan 2022 – Dec 2023</p>
           <h3><a class="experience-link" href="https://flgroup.emorychem.science/people/" target="_blank" rel="noreferrer">Fang Liu Lab</a></h3>
           <p class="role">Research Student</p>
-          <p>QM/MM and TDDFT studies of green fluorescent protein environments.</p>
+          <p>Investigated how protein environments drive energy-gap fluctuations in green fluorescent protein and its mutants, with QM/MM simulations and TDDFT absorption spectra. The work became my honors thesis (B.S. with High Honors).</p>
         </article>
       </section>
 
@@ -100,22 +104,26 @@
           <a href="https://github.com/microsoft/qdk-chemistry/tree/main/python/src/qdk_chemistry/algorithms" aria-label="QDK Chemistry algorithms">
             <span class="code-ring code-ring-stacked"><span>Python</span><span>C++</span></span>
             <strong>qdk-chemistry</strong>
-            <small class="code-description">Quantum chemistry algorithms, workflows, and resource estimation.</small>
+            <small class="code-date">2024 – 2026</small>
+            <small class="code-description">Implemented state preparation, block encoding, and quantum phase estimation in Python and Q#, enabling large-scale resource estimation and noise-aware simulation across hardware.</small>
           </a>
           <a href="https://github.com/fedimser/quant-arith-re" aria-label="QuantumArithmetic project">
             <span class="code-ring">Q#</span>
             <strong>Quantum arithmetic</strong>
-            <small class="code-description">Q# implementations and resource estimates for quantum arithmetic algorithms.</small>
+            <small class="code-date">2024 – 2025</small>
+            <small class="code-description">Implemented 10+ arithmetic algorithms as reusable Q# components; the library shipped in the Q# 1.15 release.</small>
           </a>
           <a href="https://github.com/YingrongChen/bcl" aria-label="Biochemical Library project">
             <span class="code-ring">C++</span>
             <strong>BCL</strong>
-            <small class="code-description">Cheminformatics and machine-learning tools for computer-aided drug discovery.</small>
+            <small class="code-date">2022 – 2023</small>
+            <small class="code-description">Cheminformatics and ML tools for drug discovery; integrated into Rosetta in C++ for protein–ligand scoring.</small>
           </a>
           <a href="https://github.com/microsoft/skala" aria-label="Skala project">
             <span class="code-ring">CUDA</span>
-            <strong>ML chemistry</strong>
-            <small class="code-description">GPU-accelerated deep-learning exchange-correlation functionals.</small>
+            <strong>Skala</strong>
+            <small class="code-date">2024 – 2025</small>
+            <small class="code-description">Scaled the deep-learning exchange-correlation functional across GPUs and nodes by adding MPI and CUDA support in C++.</small>
           </a>
         </div>
       </section>
@@ -124,7 +132,7 @@
     <div class="research-posts-grid">
     <section class="online-footprint research-output" id="research" aria-labelledby="research-output-title">
       <header class="footprint-heading">
-        <h2 id="research-output-title">Research paper</h2>
+        <h2 id="research-output-title">Publications</h2>
       </header>
 
       <div class="footprint-list">
@@ -136,7 +144,7 @@
           </div>
           <div>
             <h3><a class="footprint-link" href="https://arxiv.org/abs/2608.20593" target="_blank" rel="noreferrer">Clifford-efficient sparse state preparation for molecular wavefunctions</a></h3>
-            <p>Preparing sparse molecular states on a quantum computer using affine compression over GF(2).</p>
+            <p>Led the method and paper: prepares sparse molecular states using only Clifford gates and no ancillary qubits to compress the register, needing the fewest ancillas of the methods compared.</p>
           </div>
         </article>
 
@@ -147,7 +155,7 @@
           </div>
           <div>
             <h3><a class="footprint-link" href="https://arxiv.org/abs/2601.15253" target="_blank" rel="noreferrer">QDK/Chemistry: A Modular Toolkit for Quantum Chemistry Applications</a></h3>
-            <p>A toolkit for quantum algorithms in chemistry that connects classical calculations to quantum circuit execution and resource estimation.</p>
+            <p>An open-source toolkit connecting classical chemistry to quantum circuit execution and resource estimation. I contributed state preparation, block encoding, and phase estimation.</p>
           </div>
         </article>
 
@@ -159,7 +167,7 @@
           </div>
           <div>
             <h3><a class="footprint-link" href="https://ieeexplore.ieee.org/document/11250189" target="_blank" rel="noreferrer">Quantum Arithmetic Algorithms: Implementation, Resource Estimation, and Comparison</a></h3>
-            <p>Implementations and resource comparisons for quantum addition, multiplication, division, and modular exponentiation.</p>
+            <p>Compares resource costs of quantum addition, multiplication, division, and modular exponentiation. I implemented 10+ of the algorithms in Q#.</p>
           </div>
         </article>
 
@@ -170,7 +178,7 @@
           </div>
           <div>
             <h3><a class="footprint-link" href="https://arxiv.org/abs/2506.14665" target="_blank" rel="noreferrer">Accurate and scalable exchange-correlation with deep learning</a></h3>
-            <p>The Skala deep-learning exchange-correlation functional for accurate, scalable first-principles simulation.</p>
+            <p>Skala beats state-of-the-art hybrid functionals on the GMTKN55 benchmark at semi-local DFT cost. I added MPI and CUDA support to scale it across GPUs.</p>
           </div>
         </article>
 
@@ -190,7 +198,7 @@
 
     <section class="online-footprint" id="footprint" aria-labelledby="footprint-title">
       <header class="footprint-heading">
-        <h2 id="footprint-title">Online footprint</h2>
+        <h2 id="footprint-title">Press</h2>
       </header>
 
       <div class="footprint-list">
@@ -227,7 +235,7 @@
     </section>
 
     <section class="constellation-card" id="constellation" aria-labelledby="constellation-title">
-      <h2 id="constellation-title">Interest constellation</h2>
+      <h2 id="constellation-title">Interests</h2>
 
       <div class="constellation-filters" role="group" aria-label="Interest legend and filter">
         <button type="button" class="constellation-filter legend-all is-active" data-cluster="all" aria-pressed="true">All</button>
@@ -256,7 +264,7 @@
         <p class="contact-kicker">// Let's connect</p>
       </header>
       <div class="contact-body">
-        <p class="contact-note">Open to quantum software engineering roles.</p>
+        <p class="contact-note">Open to quantum software engineering, life sciences software engineering, and applied AI roles.</p>
         <div class="contact-links">
           <a class="contact-link" href="mailto:yingrong.chen.momo@gmail.com"><span>Email</span><span aria-hidden="true">↗</span></a>
           <a class="contact-link" href="https://www.linkedin.com/in/yingrong-chen/" target="_blank" rel="noreferrer"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
